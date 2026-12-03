@@ -19,4 +19,4 @@ Plain HTML and CSS, no build step. GitHub Pages can serve it straight from the `
 ## Design notes
 
 - Background `#F5F4F0` matches the presentation boards, so board images sit flush on the page.
-- One typeface (Jost), one accent (moss `#4E5A44`), one dark section (walnut, the study render).
+- One typeface (Satoshi, from Fontshare), one accent (moss `#4E5A44`), one dark section (walnut, the study render).

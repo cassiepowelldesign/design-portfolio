@@ -1,6 +1,6 @@
 /* Cassie Powell, interior designer — portfolio
    Paper matches the presentation boards (#F5F4F0) so boards sit flush on the page.
-   One family (Jost), one accent (moss), one dark moment (walnut). */
+   One family (Satoshi), one accent (moss), one dark moment (walnut). */
 
 :root {
   --paper: #f5f4f0;
@@ -18,7 +18,7 @@
   --max: 1440px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 
-  --f: "Jost", "Futura", "Avenir Next", system-ui, sans-serif;
+  --f: "Satoshi", "Avenir Next", "Helvetica Neue", system-ui, sans-serif;
 }
 
 *,
