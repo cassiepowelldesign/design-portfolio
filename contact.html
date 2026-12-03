@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Ikigai House of Design</title>
+  <meta name="description" content="Start a conversation with Cassie Powell about a residential interior design project in the Denver and Boulder area.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ikigai House, home">
+      <svg class="brand-mark" viewBox="0 0 30 40" aria-hidden="true"><rect x="0" y="0" width="1.6" height="27" fill="currentColor"/><rect x="10" y="6" width="1.6" height="34" fill="currentColor"/><rect x="28.4" y="6" width="1.6" height="34" fill="currentColor"/><rect x="10" y="22.5" width="20" height="1" fill="currentColor"/></svg>
+      <span class="brand-name">Ikigai House</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="work/index.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap contact-grid">
+      <div class="contact-intro">
+        <h1 class="display enter">Start with a conversation</h1>
+        <p class="enter d1">Tell me about the home and the way you live in it. I work with clients across the Denver and Boulder area.</p>
+        <p class="enter d1" style="margin-top:24px"><a class="link" href="https://www.instagram.com/ikigaihouseofdesign/" rel="noopener">@ikigaihouseofdesign</a></p>
+      </div>
+
+      <!-- Set the form endpoint before publishing: create a free form at formspree.io and paste its URL into action. -->
+      <form class="enter d2" action="https://formspree.io/f/YOUR-FORM-ID" method="POST">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="location">Where is the home</label>
+            <input id="location" name="location" type="text" autocomplete="address-level2">
+          </div>
+          <div class="field">
+            <label for="scope">What you have in mind</label>
+            <select id="scope" name="scope">
+              <option>Full-scope design</option>
+              <option>One or two rooms</option>
+              <option>Furnishing and styling</option>
+              <option>A design consultation</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">About the project</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button class="button" type="submit">Send note</button>
+        <p class="form-note">Your details are only used to reply to you.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="f-brand">
+        <svg viewBox="0 0 30 40" aria-hidden="true"><rect x="0" y="0" width="1.6" height="27" fill="currentColor"/><rect x="10" y="6" width="1.6" height="34" fill="currentColor"/><rect x="28.4" y="6" width="1.6" height="34" fill="currentColor"/><rect x="10" y="22.5" width="20" height="1" fill="currentColor"/></svg>
+        <p>Ikigai House of Design<br>Cassie Powell, interior designer<br>Louisville, Colorado</p>
+      </div>
+      <div class="f-col">
+        <a href="work/index.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="f-col">
+        <a href="https://www.instagram.com/ikigaihouseofdesign/" rel="noopener">Instagram</a>
+      </div>
+      <p class="f-meta">© 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
