@@ -1,4 +1,4 @@
-/* Ikigai House of Design — Cassie Powell
+/* Cassie Powell, interior designer — portfolio
    Paper matches the presentation boards (#F5F4F0) so boards sit flush on the page.
    One family (Jost), one accent (moss), one dark moment (walnut). */
 
@@ -87,7 +87,6 @@ h1, h2, h3 { font-weight: 300; margin: 0; }
   align-items: center;
   gap: 14px;
 }
-.brand-mark { width: 30px; height: 40px; flex: none; }
 .brand-name {
   font-size: clamp(28px, 4.4vw, 56px);
   font-weight: 300;
@@ -172,7 +171,7 @@ h1, h2, h3 { font-weight: 300; margin: 0; }
 .muted { color: var(--ink-3); }
 .small { font-size: 14px; line-height: 1.5; }
 
-/* ---------- Point of view (signature: the three strokes of the IH mark) ---------- */
+/* ---------- Point of view ---------- */
 
 .pov {
   display: grid;
@@ -185,16 +184,7 @@ h1, h2, h3 { font-weight: 300; margin: 0; }
 .pov-body .h2 { margin-bottom: 32px; }
 .pov-body p { color: var(--ink-2); max-width: 34rem; }
 
-.strokes {
-  display: flex;
-  gap: 10px;
-  height: 56px;
-  margin-bottom: 32px;
-}
-.strokes span { width: 1px; background: var(--ink); }
-.strokes span:nth-child(2) { margin-top: 16px; }
-
-.ikigai {
+.facets {
   list-style: none;
   padding: 0;
   margin: 40px 0 0;
@@ -202,14 +192,14 @@ h1, h2, h3 { font-weight: 300; margin: 0; }
   grid-template-columns: 1fr 1fr;
   border-top: 1px solid var(--rule);
 }
-.ikigai li {
+.facets li {
   padding: 16px 16px 16px 0;
   border-bottom: 1px solid var(--rule);
   font-size: 15px;
   color: var(--ink-2);
 }
-.ikigai li:nth-child(odd) { border-right: 1px solid var(--rule); }
-.ikigai li:nth-child(even) { padding-left: 16px; }
+.facets li:nth-child(odd) { border-right: 1px solid var(--rule); }
+.facets li:nth-child(even) { padding-left: 16px; }
 
 /* ---------- Work ---------- */
 
@@ -561,9 +551,9 @@ h1, h2, h3 { font-weight: 300; margin: 0; }
   .skills { columns: 1; }
   .field-row { grid-template-columns: 1fr; gap: 0; }
   .work-head { flex-direction: column; align-items: flex-start; }
-  .ikigai { grid-template-columns: 1fr; }
-  .ikigai li:nth-child(odd) { border-right: 0; }
-  .ikigai li:nth-child(even) { padding-left: 0; }
+  .facets { grid-template-columns: 1fr; }
+  .facets li:nth-child(odd) { border-right: 0; }
+  .facets li:nth-child(even) { padding-left: 0; }
   .shelf li { grid-template-columns: 1fr; gap: 2px; }
   .shelf .by { text-align: left; }
   .next { flex-direction: column; }

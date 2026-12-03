@@ -1,6 +1,6 @@
-# Ikigai House of Design
+# Cassie Powell, interior designer
 
-Portfolio site for Cassie Powell, residential interior designer in Louisville, Colorado.
+Job-search portfolio for Cassie Powell, residential interior designer in the Denver area. Branded under her own name; the Ikigai House logo only appears inside school presentation boards.
 
 Plain HTML and CSS, no build step. GitHub Pages can serve it straight from the `main` branch.
 
@@ -9,7 +9,7 @@ Plain HTML and CSS, no build step. GitHub Pages can serve it straight from the `
 - `index.html`: home
 - `work/`: project index, Larivière Bungalow, Classroom Conversion, drawings and studies
 - `about.html`: bio, experience, training, reading plan
-- `contact.html`: inquiry form
+- `contact.html`: contact form for hiring studios
 
 ## Before going live
 
@@ -20,4 +20,3 @@ Plain HTML and CSS, no build step. GitHub Pages can serve it straight from the `
 
 - Background `#F5F4F0` matches the presentation boards, so board images sit flush on the page.
 - One typeface (Jost), one accent (moss `#4E5A44`), one dark section (walnut, the study render).
-- The IH mark is drawn in SVG in each page header and footer.
